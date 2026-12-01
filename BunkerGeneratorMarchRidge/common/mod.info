@@ -1,0 +1,8 @@
+name=Bunker Generator Systems
+id=BunkerGeneratorMarchRidge
+description=Makes matching bunker generator rooms functional across the vanilla map.
+poster=poster.png
+icon=icon.png
+modversion=0.6.6
+versionMin=42.0
+incompatible=41.78 or earlier

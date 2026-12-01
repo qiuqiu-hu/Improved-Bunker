@@ -1,0 +1,8 @@
+VERSION = 1,
+
+option BunkerGeneratorMarchRidge.BetterGasSystem
+{
+	type = boolean, default = true,
+	page = BunkerGeneratorMarchRidge,
+	translation = BunkerGeneratorMarchRidge_BetterGasSystem,
+}

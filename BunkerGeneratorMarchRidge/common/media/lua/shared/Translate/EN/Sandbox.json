@@ -1,0 +1,5 @@
+{
+    "Sandbox_BunkerGeneratorMarchRidge": "Bunker Generator Systems",
+    "Sandbox_BunkerGeneratorMarchRidge_BetterGasSystem": "Better bunker gas system",
+    "Sandbox_BunkerGeneratorMarchRidge_BetterGasSystem_tooltip": "When enabled, working ventilation suppresses generator exhaust toxicity and disabled ventilation allows exhaust to accumulate. Facilities without ventilation keep vanilla generator toxicity. PS Delilah always uses its built-in exhaust."
+}

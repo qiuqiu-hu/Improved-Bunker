@@ -1,0 +1,5 @@
+{
+    "Sandbox_BunkerGeneratorMarchRidge": "地堡发电系统",
+    "Sandbox_BunkerGeneratorMarchRidge_BetterGasSystem": "启用更好的地堡毒气设定",
+    "Sandbox_BunkerGeneratorMarchRidge_BetterGasSystem_tooltip": "开启后，通风运行时不会因发电机废气中毒，关闭通风则废气会积聚并产生毒性。没有通风设备的设施保留原版毒气逻辑。PS Delilah 内河船始终使用自带排气。"
+}
