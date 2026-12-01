@@ -44,7 +44,7 @@
 - 附带开放 API 与外部注册表，供其他地图模组对接。
 - 多人服务器的权限校验尚未完全经过测试。
 
-详见文档：[兼容性说明](docs/COMPATIBILITY_CN.md)、[创意工坊上传指南](docs/WORKSHOP_UPLOAD_CN.md)
+详见文档：[兼容性说明](docs/COMPATIBILITY_CN.md)
 
 ## 许可协议
 
@@ -104,7 +104,7 @@
 - Includes an API and external registration table for map mods.
 - Multiplayer server authority is not yet fully validated.
 
-See [Compatibility](docs/COMPATIBILITY_CN.md) and [Workshop Upload](docs/WORKSHOP_UPLOAD_CN.md).
+See [Compatibility](docs/COMPATIBILITY_CN.md) 
 
 ## License
 
