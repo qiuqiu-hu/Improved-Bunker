@@ -23,11 +23,11 @@
 
 | Facility | Master switch |
 |---|---|
-| Bunker of Sanyueling School | `6485,5449,z=-1` |
-| Rosewood Industrial | `7961,11274,z=0` |
-| March Ridge School bunker | `9949,12615,z=-4` |
-| PS Delilah | `2058,5684,z=-1` |
-| Anruisi underground warehouse | `12569,11564,z=-10` |
+| Basement of Hebin Town School | `6485,5449,z=-1` |
+| Rosewood Northwest Industrial Facility | `7961,11274,z=0` |
+| Bunker of Sanyue Ridge School | `9949,12615,z=-4` |
+| PS Delilah Inland Waterway Vessel | `2058,5684,z=-1` |
+| Underground warehouse in Anruisi Town | `12569,11564,z=-10` |
 
 ## Installation
 
