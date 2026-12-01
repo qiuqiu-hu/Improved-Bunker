@@ -1,4 +1,4 @@
-# 可运行地堡发电系统
+# 更好的地堡
 
 **《僵尸毁灭工程》42 版模组**
 **更好的地堡**
@@ -56,7 +56,7 @@
 禁止倒卖、付费售卖以及一切盈利相关行为。
 
 
-# Working Bunker Generator Systems
+
 
 **Project Zomboid Build 42 mod**
 
