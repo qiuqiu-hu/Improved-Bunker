@@ -23,7 +23,7 @@
 
 | Facility | Master switch |
 |---|---|
-| Riverside School | `6485,5449,z=-1` |
+| Bunker of Sanyueling School | `6485,5449,z=-1` |
 | Rosewood Industrial | `7961,11274,z=0` |
 | March Ridge School bunker | `9949,12615,z=-4` |
 | PS Delilah | `2058,5684,z=-1` |
